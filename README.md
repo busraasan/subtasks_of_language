@@ -1,25 +1,34 @@
 # subtasks_of_language
 
-My implementations:
-src/activation_patching.py
-src/advanced_path_patching.py
-these include kl divergence and logit diff
+## Implementations
 
-Switched to ready implementation from Curt Tigges: [repo](https://github.com/curt-tigges/eliciting-latent-sentiment)
-trials_from_repos/exploratory_analysis_act_patch
-any of them is fine, these include teacher forcing and logit diff
+- **My implementations**
+  - `src/activation_patching.py`
+  - `src/advanced_path_patching.py`  
+  Includes **KL divergence** and **logit diff**.
 
-Batch size is always 1
+- **Ready implementation from Curt Tigges** ([repo](https://github.com/curt-tigges/eliciting-latent-sentiment))
+  - `trials_from_repos/exploratory_analysis_act_patch`  
+  Any of them is fine; includes **teacher forcing** and **logit diff**.
 
-Example datasets: pos_cf_datasets
-gpt_* --> controlled datasets I have created with very short sentences, having only verb, noun, pronoun
-In the style of Alan's task
+## Notes
 
-My initial task, predicting the first instance of the tag from the sentence.
-penn_* and pos_* 
+- **Batch size** is always `1`.
 
-pos_dataset_tv.json & pos_dataset_simple.json: simpler sentences
-penn_pos_dataset_balanced.json: tagged sentences from penn treebank, having the same amount instances of each label
+## Example datasets
 
+1. `pos_cf_datasets/`  
+   - `gpt_*` → controlled datasets I created with very short sentences (verb, noun, pronoun only).  
+   - In the style of Alan’s task.
 
+2. `data/`  
+   - `penn_pos_dataset_all.csv` → for `exploratory_analysis.ipynb`. It formats this dataset into my task schema and treats each tagged word as a separate data point, even when they come from the same sentence.
 
+## Task variants
+
+- **Initial task:** predicting the first instance of the tag from the sentence.  
+  - Files: `penn_*` and `pos_*`.
+
+- **Additional JSON sets:**  
+  - `pos_dataset_tv.json` & `pos_dataset_simple.json` — simpler sentences.  
+  - `penn_pos_dataset_balanced.json` — tagged sentences from Penn Treebank with the same number of instances per label.
