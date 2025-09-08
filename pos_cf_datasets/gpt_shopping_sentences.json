@@ -1,0 +1,52 @@
+[
+{
+"Sentence": "He enjoys shopping",
+"Tags": "He: pronoun, enjoys: verb, shopping:",
+"Answer": "noun"
+},
+{
+"Sentence": "He hates shopping",
+"Tags": "He: pronoun, hates: verb, shopping:",
+"Answer": "noun"
+},
+{
+"Sentence": "He avoids shopping",
+"Tags": "He: pronoun, avoids: verb, shopping:",
+"Answer": "noun"
+},
+{
+"Sentence": "He prefers shopping",
+"Tags": "He: pronoun, prefers: verb, shopping:",
+"Answer": "noun"
+},
+{
+"Sentence": "He postpones shopping",
+"Tags": "He: pronoun, postpones: verb, shopping:",
+"Answer": "noun"
+},
+{
+"Sentence": "He delays shopping",
+"Tags": "He: pronoun, delays: verb, shopping:",
+"Answer": "noun"
+},
+{
+"Sentence": "He plans shopping",
+"Tags": "He: pronoun, plans: verb, shopping:",
+"Answer": "noun"
+},
+{
+"Sentence": "He resumes shopping",
+"Tags": "He: pronoun, resumes: verb, shopping:",
+"Answer": "noun"
+},
+{
+"Sentence": "He finishes shopping",
+"Tags": "He: pronoun, finishes: verb, shopping:",
+"Answer": "noun"
+},
+{
+"Sentence": "He begins shopping",
+"Tags": "He: pronoun, begins: verb, shopping:",
+"Answer": "noun"
+}
+]

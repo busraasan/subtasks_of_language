@@ -1,0 +1,52 @@
+[
+  {
+    "clean_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: She enjoys shopping\nTags: She: pronoun, enjoys: verb, shopping:\nAnswer:",
+    "corr_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: She enjoys shopping\nTags: She: verb, enjoys: adjective, shopping:\nAnswer:",
+    "answer": "noun"
+  },
+  {
+    "clean_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: They enjoy shopping\nTags: They: pronoun, enjoy: verb, shopping:\nAnswer:",
+    "corr_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: They enjoy shopping\nTags: They: adjective, enjoy: pronoun, shopping:\nAnswer:",
+    "answer": "noun"
+  },
+  {
+    "clean_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: We enjoy shopping\nTags: We: pronoun, enjoy: verb, shopping:\nAnswer:",
+    "corr_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: We enjoy shopping\nTags: We: determiner, enjoy: adverb, shopping:\nAnswer:",
+    "answer": "noun"
+  },
+  {
+    "clean_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: I enjoy shopping\nTags: I: pronoun, enjoy: verb, shopping:\nAnswer:",
+    "corr_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: I enjoy shopping\nTags: I: adverb, enjoy: adverb, shopping:\nAnswer:",
+    "answer": "noun"
+  },
+  {
+    "clean_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: You enjoy shopping\nTags: You: pronoun, enjoy: verb, shopping:\nAnswer:",
+    "corr_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: You enjoy shopping\nTags: You: verb, enjoy: adjective, shopping:\nAnswer:",
+    "answer": "noun"
+  },
+  {
+    "clean_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: It enjoys shopping\nTags: It: pronoun, enjoys: verb, shopping:\nAnswer:",
+    "corr_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: It enjoys shopping\nTags: It: verb, enjoys: pronoun, shopping:\nAnswer:",
+    "answer": "noun"
+  },
+  {
+    "clean_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: Someone enjoys shopping\nTags: Someone: pronoun, enjoys: verb, shopping:\nAnswer:",
+    "corr_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: Someone enjoys shopping\nTags: Someone: preposition, enjoys: adjective, shopping:\nAnswer:",
+    "answer": "noun"
+  },
+  {
+    "clean_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: Everyone enjoys shopping\nTags: Everyone: pronoun, enjoys: verb, shopping:\nAnswer:",
+    "corr_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: Everyone enjoys shopping\nTags: Everyone: preposition, enjoys: noun, shopping:\nAnswer:",
+    "answer": "noun"
+  },
+  {
+    "clean_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: Nobody enjoys shopping\nTags: Nobody: pronoun, enjoys: verb, shopping:\nAnswer:",
+    "corr_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: Nobody enjoys shopping\nTags: Nobody: adjective, enjoys: adjective, shopping:\nAnswer:",
+    "answer": "noun"
+  },
+  {
+    "clean_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: One enjoys shopping\nTags: One: pronoun, enjoys: verb, shopping:\nAnswer:",
+    "corr_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: One enjoys shopping\nTags: One: adjective, enjoys: adverb, shopping:\nAnswer:",
+    "answer": "noun"
+  }
+]

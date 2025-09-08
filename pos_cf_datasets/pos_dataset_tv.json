@@ -1,0 +1,97 @@
+[
+  {
+    "Sentence": "The cat chased the mouse.",
+    "POS tag": "Noun",
+    "Answer": "cat"
+  },
+  {
+    "Sentence": "Children play in the garden.",
+    "POS tag": "Noun",
+    "Answer": "Children"
+  },
+  {
+    "Sentence": "Books were stacked on the shelf.",
+    "POS tag": "Noun",
+    "Answer": "Books"
+  },
+
+  {
+    "Sentence": "She went to the store.",
+    "POS tag": "Pronoun",
+    "Answer": "She"
+  },
+  {
+    "Sentence": "They are watching a movie.",
+    "POS tag": "Pronoun",
+    "Answer": "They"
+  },
+  {
+    "Sentence": "He forgot his umbrella.",
+    "POS tag": "Pronoun",
+    "Answer": "He"
+  },
+
+  {
+    "Sentence": "The dog barked loudly.",
+    "POS tag": "Verb",
+    "Answer": "barked"
+  },
+  {
+    "Sentence": "She writes letters every day.",
+    "POS tag": "Verb",
+    "Answer": "writes"
+  },
+  {
+    "Sentence": "Birds fly across the sky.",
+    "POS tag": "Verb",
+    "Answer": "fly"
+  },
+
+  {
+    "Sentence": "He quickly closed the window.",
+    "POS tag": "Adverb",
+    "Answer": "quickly"
+  },
+  {
+    "Sentence": "She sings calmly.",
+    "POS tag": "Adverb",
+    "Answer": "calmly"
+  },
+  {
+    "Sentence": "The train arrived late.",
+    "POS tag": "Adverb",
+    "Answer": "late"
+  },
+
+  {
+    "Sentence": "The tall man opened the door.",
+    "POS tag": "Adjective",
+    "Answer": "tall"
+  },
+  {
+    "Sentence": "She wore a red dress.",
+    "POS tag": "Adjective",
+    "Answer": "red"
+  },
+  {
+    "Sentence": "It was a difficult question.",
+    "POS tag": "Adjective",
+    "Answer": "difficult"
+  },
+
+  {
+    "Sentence": "The book is on the table.",
+    "POS tag": "Preposition",
+    "Answer": "on"
+  },
+  {
+    "Sentence": "He walked through the tunnel.",
+    "POS tag": "Preposition",
+    "Answer": "through"
+  },
+  {
+    "Sentence": "She walked under the bridge.",
+    "POS tag": "Preposition",
+    "Answer": "under"
+  }
+]

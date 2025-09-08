@@ -1,0 +1,52 @@
+[
+{
+"Sentence": "She enjoys shopping",
+"Tags": "She: pronoun, enjoys: verb, shopping:",
+"Answer": "noun"
+},
+{
+"Sentence": "They enjoy shopping",
+"Tags": "They: pronoun, enjoy: verb, shopping:",
+"Answer": "noun"
+},
+{
+"Sentence": "We enjoy shopping",
+"Tags": "We: pronoun, enjoy: verb, shopping:",
+"Answer": "noun"
+},
+{
+"Sentence": "I enjoy shopping",
+"Tags": "I: pronoun, enjoy: verb, shopping:",
+"Answer": "noun"
+},
+{
+"Sentence": "You enjoy shopping",
+"Tags": "You: pronoun, enjoy: verb, shopping:",
+"Answer": "noun"
+},
+{
+"Sentence": "It enjoys shopping",
+"Tags": "It: pronoun, enjoys: verb, shopping:",
+"Answer": "noun"
+},
+{
+"Sentence": "Someone enjoys shopping",
+"Tags": "Someone: pronoun, enjoys: verb, shopping:",
+"Answer": "noun"
+},
+{
+"Sentence": "Everyone enjoys shopping",
+"Tags": "Everyone: pronoun, enjoys: verb, shopping:",
+"Answer": "noun"
+},
+{
+"Sentence": "Nobody enjoys shopping",
+"Tags": "Nobody: pronoun, enjoys: verb, shopping:",
+"Answer": "noun"
+},
+{
+"Sentence": "One enjoys shopping",
+"Tags": "One: pronoun, enjoys: verb, shopping:",
+"Answer": "noun"
+}
+]

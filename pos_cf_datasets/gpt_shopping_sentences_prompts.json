@@ -1,0 +1,52 @@
+[
+  {
+    "clean_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: He enjoys shopping\nTags: He: pronoun, enjoys: verb, shopping:\nAnswer:",
+    "corr_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: He enjoys shopping\nTags: He: verb, enjoys: adjective, shopping:\nAnswer:",
+    "answer": "noun"
+  },
+  {
+    "clean_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: He hates shopping\nTags: He: pronoun, hates: verb, shopping:\nAnswer:",
+    "corr_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: He hates shopping\nTags: He: adjective, hates: pronoun, shopping:\nAnswer:",
+    "answer": "noun"
+  },
+  {
+    "clean_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: He avoids shopping\nTags: He: pronoun, avoids: verb, shopping:\nAnswer:",
+    "corr_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: He avoids shopping\nTags: He: determiner, avoids: adverb, shopping:\nAnswer:",
+    "answer": "noun"
+  },
+  {
+    "clean_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: He prefers shopping\nTags: He: pronoun, prefers: verb, shopping:\nAnswer:",
+    "corr_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: He prefers shopping\nTags: He: adverb, prefers: adverb, shopping:\nAnswer:",
+    "answer": "noun"
+  },
+  {
+    "clean_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: He postpones shopping\nTags: He: pronoun, postpones: verb, shopping:\nAnswer:",
+    "corr_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: He postpones shopping\nTags: He: verb, postpones: adjective, shopping:\nAnswer:",
+    "answer": "noun"
+  },
+  {
+    "clean_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: He delays shopping\nTags: He: pronoun, delays: verb, shopping:\nAnswer:",
+    "corr_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: He delays shopping\nTags: He: verb, delays: pronoun, shopping:\nAnswer:",
+    "answer": "noun"
+  },
+  {
+    "clean_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: He plans shopping\nTags: He: pronoun, plans: verb, shopping:\nAnswer:",
+    "corr_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: He plans shopping\nTags: He: preposition, plans: adjective, shopping:\nAnswer:",
+    "answer": "noun"
+  },
+  {
+    "clean_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: He resumes shopping\nTags: He: pronoun, resumes: verb, shopping:\nAnswer:",
+    "corr_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: He resumes shopping\nTags: He: preposition, resumes: noun, shopping:\nAnswer:",
+    "answer": "noun"
+  },
+  {
+    "clean_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: He finishes shopping\nTags: He: pronoun, finishes: verb, shopping:\nAnswer:",
+    "corr_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: He finishes shopping\nTags: He: adjective, finishes: adjective, shopping:\nAnswer:",
+    "answer": "noun"
+  },
+  {
+    "clean_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: He begins shopping\nTags: He: pronoun, begins: verb, shopping:\nAnswer:",
+    "corr_prompt": "Sentence: They record shows.\nTags: They: pronoun, record: verb, shows: noun\nAnswer: noun\n\nSentence: The record skipped.\nTags: The: determiner, record: noun, skipped: verb\nAnswer: verb\n\nSentence: We record it:\nTags: We: pronoun, record: verb, it: pronoun\nAnswer: pronoun\n\nSentence: He begins shopping\nTags: He: adjective, begins: adverb, shopping:\nAnswer:",
+    "answer": "noun"
+  }
+]

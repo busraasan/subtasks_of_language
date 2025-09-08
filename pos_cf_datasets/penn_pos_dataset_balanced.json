@@ -1,0 +1,227 @@
+[
+  {
+    "Sentence": "Furthermore that period of time might still be very long and I don't think it 's something we can do anything about .",
+    "POS tag": "adverb",
+    "Answer": "Furthermore"
+  },
+  {
+    "Sentence": "What kind of salary range does everyone fit into or expect ?",
+    "POS tag": "conjunction",
+    "Answer": "or"
+  },
+  {
+    "Sentence": "Proponents of the funding arrangement predict that, based on recent filing levels of more than 2,000 a year, the fees will yield at least $ 40 million this fiscal year, or $ 10 million more than the budget cuts .",
+    "POS tag": "number",
+    "Answer": "million"
+  },
+  {
+    "Sentence": "Instead, they map out a strategy in several phases from now until 1995 .",
+    "POS tag": "particle",
+    "Answer": "out"
+  },
+  {
+    "Sentence": "Beihai city 's rise to prominence is one of the important indicators of the remarkable achievements attained by the Guangxi Zhuangzu Autonomous Region in its recent years of opening up to the outside world .",
+    "POS tag": "determiner",
+    "Answer": "one"
+  },
+  {
+    "Sentence": "What you plant is only a seed, maybe wheat or something else .",
+    "POS tag": "conjunction",
+    "Answer": "or"
+  },
+  {
+    "Sentence": "This legislative activity comes as both sides are undertaking new mobilization efforts, plunging into gubernatorial races in Virginia and New Jersey, and girding for next autumn 's state elections .",
+    "POS tag": "noun",
+    "Answer": "sides"
+  },
+  {
+    "Sentence": "Based on the briefing given by you two experts, both Japanese Prime Minister Junichiro Koizumi and Russian President Putin, they both achieved their own aims in form and, er, obtained what they wanted through this visit .",
+    "POS tag": "conjunction",
+    "Answer": "and"
+  },
+  {
+    "Sentence": "He would ultimately have some ideological problems.",
+    "POS tag": "adverb",
+    "Answer": "ultimately"
+  },
+  {
+    "Sentence": "Going forward along the thorny path, we suddenly see the daylight and a bright and broad road leading to the future. That is moving the capital to Chengdu to rebuild western Sichuan .",
+    "POS tag": "adjective",
+    "Answer": "thorny"
+  },
+  {
+    "Sentence": "Of course, to sell operational know-how, this knowledge must be converted into steps, systems, and standards, and must be well - packaged .",
+    "POS tag": "adverb",
+    "Answer": "Of course"
+  },
+  {
+    "Sentence": "But mobilizing troops at home and sending them off to another country are two different things; it was just that their logistics couldn't support it .",
+    "POS tag": "pronoun",
+    "Answer": "it"
+  },
+  {
+    "Sentence": "As she points out, however, online stories are often posted several at a time, or abandoned half way through when their authors find themselves too busy for writing .",
+    "POS tag": "conjunction",
+    "Answer": "as"
+  },
+  {
+    "Sentence": "We proceed with exemplary fairness.",
+    "POS tag": "verb",
+    "Answer": "proceed"
+  },
+  {
+    "Sentence": "Anyway, I don't recall many other examples anymore, but I vividly remember feeling frustrated in this manner often enough while learning Python that I would actually exclaim, Guido !!!!",
+    "POS tag": "preposition",
+    "Answer": "in"
+  },
+  {
+    "Sentence": "If it had been possible, you would have taken out your own eyes and given them to me .",
+    "POS tag": "particle",
+    "Answer": "out"
+  },
+  {
+    "Sentence": "Translant Inc., Rancho Cucamonga, Calif., got an $86 million Navy contract for missile - launch systems .",
+    "POS tag": "number",
+    "Answer": "86"
+  },
+  {
+    "Sentence": "I have told you all this so that you won't lose your faith when you face troubles .",
+    "POS tag": "determiner",
+    "Answer": "all"
+  },
+  {
+    "Sentence": "I'm John Seganthaler.",
+    "POS tag": "noun",
+    "Answer": "John"
+  },
+  {
+    "Sentence": "The tentative settlement between Gulf Power, a Pensacola, Fla., electric company, and federal prosecutors would mark the end of one part of a wide - ranging inquiry of Southern Co. in the past year .",
+    "POS tag": "adjective",
+    "Answer": "tentative"
+  },
+  {
+    "Sentence": "During the test, the roof couldn't be depressed more than five inches .",
+    "POS tag": "noun",
+    "Answer": "test"
+  },
+  {
+    "Sentence": "What employees in critical departments were supposed to do, right, what the leaders in critical departments were supposed to do, it was all clearly spelled out .",
+    "POS tag": "verb",
+    "Answer": "were"
+  },
+  {
+    "Sentence": "The battle of the editorials reflects what many political analysts predict will be one of the closest Presidential races in decades .",
+    "POS tag": "adjective",
+    "Answer": "political"
+  },
+  {
+    "Sentence": "The merger must be formally approved by the partners of both firms but is expected to be completed by year end .",
+    "POS tag": "noun",
+    "Answer": "merger"
+  },
+  {
+    "Sentence": "I saw what is happening with my own eyes, so what do you think of a big city like the city of Riyadh ?",
+    "POS tag": "pronoun",
+    "Answer": "what"
+  },
+  {
+    "Sentence": "They said they dropped plans to infiltrate the Kennedy Space Center after NASA beefed up its security .",
+    "POS tag": "verb",
+    "Answer": "said"
+  },
+  {
+    "Sentence": "Even though Saddam still has the right to appeal to the appellate court, once the sentence has been determined it must be carried out within thirty days .",
+    "POS tag": "determiner",
+    "Answer": "the"
+  },
+  {
+    "Sentence": "In addition, Ms. Consolo says, tenants usually can negotiate to pay rents that are about one-quarter lower than landlords' initial asking price .",
+    "POS tag": "adjective",
+    "Answer": "initial"
+  },
+  {
+    "Sentence": "Then Jesus used this story: There was a rich man who had some land .",
+    "POS tag": "adjective",
+    "Answer": "rich"
+  },
+  {
+    "Sentence": "Chen laments, The old lady at the market sells beans to everybody else at 80 cents per jin, but she jacks up the price on me to two dollars.",
+    "POS tag": "particle",
+    "Answer": "up"
+  },
+  {
+    "Sentence": "P&G, Cincinnati, agreed to exchange 0.272 share of its common stock for each share of Noxell common and Class B stock, a total of about 11 million P&G shares .",
+    "POS tag": "conjunction",
+    "Answer": "and"
+  },
+  {
+    "Sentence": "Neil Young tells a story of driving his vegetable oil -LRB- or whatever -RRB- powered Hummer around and getting razzed by the greenies for it, and then -LRB- I can only suppose with sinister delight -RRB- telling them how much greener he's drving than they are .",
+    "POS tag": "pronoun",
+    "Answer": "his"
+  },
+  {
+    "Sentence": "A report issued late yesterday by Standard & Poor's Corp. concluded the quake won't cause widescale credit deterioration for issuers and debt issues in the 12-county area of Northern California affected by the quake.",
+    "POS tag": "number",
+    "Answer": "12"
+  },
+  {
+    "Sentence": "In fact, you can use disputing to reduce and stop negative thoughts related to any unpleasant events which have happened in your life .",
+    "POS tag": "verb",
+    "Answer": "use"
+  },
+  {
+    "Sentence": "The department would be required to block the buy-out if the acquisition is likely to financially weaken a carrier so that safety would be impaired; its ability to compete would be sharply diminished; it would be put into foreign control; or if the transaction would result in the sale of airline - related assets -- unless selling such assets had an overriding public benefit .",
+    "POS tag": "preposition",
+    "Answer": "to"
+  },
+  {
+    "Sentence": "What you have here is intuition made manifest.",
+    "POS tag": "adverb",
+    "Answer": "here"
+  },
+  {
+    "Sentence": "Some HUD money actually does trickle down to the poor, and zeroing out housing middlemen would free up more money for public housing tenants to manage and even own their units .",
+    "POS tag": "particle",
+    "Answer": "out"
+  },
+  {
+    "Sentence": "Shao Tsung - hai, a professor at National Chengchih University and a campaign staffer for James Soong, states: Soong has reiterated that he personally has no intention of organizing a new political party after the election .",
+    "POS tag": "preposition",
+    "Answer": "after"
+  },
+  {
+    "Sentence": "I said that everything written about me must happen -- everything written in the Law of Moses, the books of the prophets, and the Psalms.",
+    "POS tag": "noun",
+    "Answer": "everything"
+  },
+  {
+    "Sentence": "Inter Milan has not suffered a single defeat in the local championship since the beginning of the season -LRB- 11 wins and 3 ties -RRB- after it was given the title following its revocation from Juventus, which dropped to second place when a number of points were transferred from its total to its neighbor Milan, the runner - up, because of their involvement in the score - tampering scandal .",
+    "POS tag": "determiner",
+    "Answer": "the"
+  },
+  {
+    "Sentence": "The Chinese people 's dauntless national spirit was once again unfolded, behind the figure of the premier in particular, this 66 - year - old premier who was just the same as an ordinary old Chinese person, rushing about the disaster zones .",
+    "POS tag": "determiner",
+    "Answer": "an"
+  },
+  {
+    "Sentence": "The appetite for oil - service stocks has been especially strong, although some got hit yesterday when Shearson Lehman Hutton cut its short - term investment ratings on them .",
+    "POS tag": "pronoun",
+    "Answer": "its"
+  },
+  {
+    "Sentence": "Now a startling new approach is available to building your financial portfolio without undue risk, without extensive planning and without hurting your life style one bit !",
+    "POS tag": "preposition",
+    "Answer": "without"
+  },
+  {
+    "Sentence": "Pershare net fell to 4.97 yen from 5.40 yen .",
+    "POS tag": "number",
+    "Answer": "4.97"
+  },
+  {
+    "Sentence": "The controversy began in 1987 when the National Institutes of Health, aware of the policy implications of its research, asked for an HHS review of its plan to implant fetal tissue into the brain of a patient suffering from Parkinson 's disease .",
+    "POS tag": "adjective",
+    "Answer": "fetal"
+  }
+]
