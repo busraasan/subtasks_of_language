@@ -26,7 +26,7 @@
 - **Alan's task:** predicting the first instance of the tag from the sentence.  
    - `gpt_*` → controlled datasets I created with very short sentences (verb, noun, pronoun only).  
    - In the style of Alan’s task.
-   - Other than `exploratory_analysis.ipynb`, `notebooks/advanced_path_patching.ipynb` and the ipynb's include Alan's task.
+   - Other than `exploratory_analysis.ipynb` and `notebooks/advanced_path_patching.ipynb`i others ipynb's include Alan's task.
 
 2. `data/`  
    - `penn_pos_dataset_all.csv` → for `exploratory_analysis.ipynb`. It formats this dataset into my task schema and treats each tagged word as a separate data point, even when they come from the same sentence.
