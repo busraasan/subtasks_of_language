@@ -28,5 +28,5 @@
 
 - **Initial task:** predicting the first instance of the tag from the sentence.  
   - Files: `penn_*` and `pos_*`.
- - `pos_dataset_tv.json` & `pos_dataset_simple.json` — simpler sentences.  
- - `penn_pos_dataset_balanced.json` — tagged sentences from Penn Treebank with the same number of instances per label.
+  - `pos_dataset_tv.json` & `pos_dataset_simple.json` — simpler sentences.  
+  - `penn_pos_dataset_balanced.json` — tagged sentences from Penn Treebank with the same number of instances per label.
